@@ -74,7 +74,7 @@ this README.
 
 ### Catalog
 
-![Catalog](Frontend/public/img/Catalog.png)
+![Catalog](Frontend/public/img/Catlog.png)
 
 ### Collection
 
